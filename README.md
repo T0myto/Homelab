@@ -32,9 +32,8 @@ Un dashboard Home Assistant sur une tablette, et un brief lu à voix haute chaqu
 | Audio | Spotify | Lecteur dans le dashboard | ✅ en service |
 | Données | Google Agenda (lien iCal), Met.no | Agenda du jour et météo | ✅ en service |
 | Tablette | Huawei MediaPad M5 lite, application Home Assistant, ADB (Android Debug Bridge) | Affichage mural, écran éteint la nuit | ✅ en service |
-| Réseau | Pi-hole | DNS local et blocage de pubs | 🔜 à installer |
+| Réseau | AdGuard Home | DNS local et blocage de pubs | 🔜 à installer |
 | Réseau | Tailscale (VPN) | Accès sécurisé au réseau maison depuis n'importe où, sans ouvrir de port | ✅ en service |
-| Monitoring | Grafana | Tableaux de bord de supervision | 🔜 à installer |
 
 ## 📍 État actuel
 
@@ -55,9 +54,8 @@ Tous tournent en conteneurs Docker dans la VM, gérés avec Portainer.
 | Portainer CE 2.45 | Interface graphique de Docker | ✅ installé |
 | Home Assistant 2026.10 | Domotique et dashboard | ✅ installé |
 | Node-RED | Automatisations | ✅ installé, relié à Home Assistant |
-| Pi-hole | DNS local et blocage de pubs | 🔜 à installer |
+| AdGuard Home | DNS local et blocage de pubs | 🔜 à installer |
 | Tailscale | VPN : accès distant au réseau maison | ✅ installé sur la VM |
-| Grafana | Monitoring | 🔜 à installer |
 
 L'accès depuis l'extérieur passe par Tailscale : la VM annonce le réseau local, aucun port n'est ouvert sur la box.
 
@@ -82,6 +80,5 @@ Le fichier `node-red/brief-du-matin.json` contient un emploi du temps d'exemple 
 - [x] Écran de la tablette éteint de 23h à 7h15 par ADB (`node-red/ecran-tablette.json`)
 - [x] Lampes Tuya dans Home Assistant et dans le dashboard
 - [x] Module des volets (ESPSomfy RTS) dans Home Assistant et dans le dashboard
-- [ ] Pi-hole
+- [ ] AdGuard Home
 - [x] VPN Tailscale : accès distant au réseau maison, testé depuis l'extérieur
-- [ ] Grafana
