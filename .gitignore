@@ -1,0 +1,2 @@
+# Copies privées (vrais horaires de cours), jamais envoyées sur GitHub
+*.prive.json

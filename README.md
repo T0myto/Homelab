@@ -67,13 +67,7 @@ Intégrations Home Assistant en place : Tuya, Google Cast, Google Translate text
 
 Un seul brief vocal par jour de cours, 35 min avant le premier cours : date, météo, cours du jour et événements de l'agenda du jour. Rien le week-end ni pendant les vacances.
 
-| Jour | Début des cours | Brief |
-|---|---|---|
-| Lundi | 10h00 | 9h25 |
-| Mardi | 8h50 | 8h15 |
-| Mercredi | 13h20 | 12h45 |
-| Jeudi | 8h25 | 7h50 |
-| Vendredi | 8h00 | 7h25 |
+Le fichier `node-red/brief-du-matin.json` contient un emploi du temps d'exemple : les vrais horaires se règlent dans Node-RED.
 
 ## 🚧 Roadmap
 
